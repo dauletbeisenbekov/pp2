@@ -1,0 +1,30 @@
+[
+    {
+        "name": "Alice Smith",
+        "email": "alice@gmail.com",
+        "birthday": "1995-03-12",
+        "group": "Work",
+        "phones": [
+            "87071112233 (work)",
+            "87475556677 (mobile)"
+        ]
+    },
+    {
+        "name": "John Doe",
+        "email": "johndoe@yahoo.com",
+        "birthday": "1988-11-25",
+        "group": "Friends",
+        "phones": [
+            "87010009988 (mobile)"
+        ]
+    },
+    {
+        "name": "Maria Garcia",
+        "email": "m.garcia@mail.ru",
+        "birthday": "2000-01-05",
+        "group": "Family",
+        "phones": [
+            "87773332211 (home)"
+        ]
+    }
+]
